@@ -1,0 +1,10 @@
+id,topic,category,difficulty,description,key_concepts,tags
+1,Python Basics,programming,Beginner,Introduction to Python programming language,"Variables;Data Types;Control Flow;Functions;Classes","python;programming;basics;beginner"
+2,Machine Learning,ai,Intermediate,Machine Learning fundamentals and applications,"Supervised Learning;Unsupervised Learning;Neural Networks;Training","ml;ai;machine learning;data science"
+3,Data Structures,programming,Intermediate,Fundamental data structures in computer science,"Arrays;Linked Lists;Stacks;Queues;Trees","data structures;algorithms;computer science"
+4,Algorithms,programming,Advanced,Algorithm design and analysis,"Sorting;Searching;Dynamic Programming;Graph Algorithms","algorithms;computer science;optimization"
+5,Neural Networks,ai,Advanced,Deep learning and neural network architectures,"Perceptrons;Backpropagation;CNNs;RNNs;Transformers","neural networks;deep learning;ai"
+6,Natural Language Processing,ai,Advanced,NLP techniques and applications,"Tokenization;Embeddings;Language Models;Sentiment Analysis","nlp;ai;language processing"
+7,Database Systems,data,Intermediate,Database design and SQL,"Relational Model;SQL;Indexing;Transactions","database;sql;data management"
+8,Web Development,programming,Intermediate,Building web applications,"HTML;CSS;JavaScript;APIs;Frameworks","web;frontend;backend;development"
+

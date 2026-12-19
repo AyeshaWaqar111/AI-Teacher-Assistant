@@ -1,0 +1,75 @@
+[
+  {
+    "id": 1,
+    "topic": "Python Basics",
+    "category": "programming",
+    "difficulty": "Beginner",
+    "description": "Introduction to Python programming language",
+    "key_concepts": ["Variables", "Data Types", "Control Flow", "Functions", "Classes"],
+    "tags": ["python", "programming", "basics", "beginner"]
+  },
+  {
+    "id": 2,
+    "topic": "Machine Learning",
+    "category": "ai",
+    "difficulty": "Intermediate",
+    "description": "Machine Learning fundamentals and applications",
+    "key_concepts": ["Supervised Learning", "Unsupervised Learning", "Neural Networks", "Training"],
+    "tags": ["ml", "ai", "machine learning", "data science"]
+  },
+  {
+    "id": 3,
+    "topic": "Data Structures",
+    "category": "programming",
+    "difficulty": "Intermediate",
+    "description": "Fundamental data structures in computer science",
+    "key_concepts": ["Arrays", "Linked Lists", "Stacks", "Queues", "Trees"],
+    "tags": ["data structures", "algorithms", "computer science"]
+  },
+  {
+    "id": 4,
+    "topic": "Algorithms",
+    "category": "programming",
+    "difficulty": "Advanced",
+    "description": "Algorithm design and analysis",
+    "key_concepts": ["Sorting", "Searching", "Dynamic Programming", "Graph Algorithms"],
+    "tags": ["algorithms", "computer science", "optimization"]
+  },
+  {
+    "id": 5,
+    "topic": "Neural Networks",
+    "category": "ai",
+    "difficulty": "Advanced",
+    "description": "Deep learning and neural network architectures",
+    "key_concepts": ["Perceptrons", "Backpropagation", "CNNs", "RNNs", "Transformers"],
+    "tags": ["neural networks", "deep learning", "ai"]
+  },
+  {
+    "id": 6,
+    "topic": "Natural Language Processing",
+    "category": "ai",
+    "difficulty": "Advanced",
+    "description": "NLP techniques and applications",
+    "key_concepts": ["Tokenization", "Embeddings", "Language Models", "Sentiment Analysis"],
+    "tags": ["nlp", "ai", "language processing"]
+  },
+  {
+    "id": 7,
+    "topic": "Database Systems",
+    "category": "data",
+    "difficulty": "Intermediate",
+    "description": "Database design and SQL",
+    "key_concepts": ["Relational Model", "SQL", "Indexing", "Transactions"],
+    "tags": ["database", "sql", "data management"]
+  },
+  {
+    "id": 8,
+    "topic": "Web Development",
+    "category": "programming",
+    "difficulty": "Intermediate",
+    "description": "Building web applications",
+    "key_concepts": ["HTML", "CSS", "JavaScript", "APIs", "Frameworks"],
+    "tags": ["web", "frontend", "backend", "development"]
+  }
+]
+
