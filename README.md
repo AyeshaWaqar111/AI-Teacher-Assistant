@@ -1,4 +1,4 @@
-# 🎓 AI Teacher Assistant
+#  AI Teacher Assistant
 
 An AI-powered tutoring system that explains topics, generates quizzes (from a topic or a PDF), evaluates student answers with detailed feedback, answers questions about YouTube videos, and tracks each student's progress.
 
@@ -6,7 +6,7 @@ An AI-powered tutoring system that explains topics, generates quizzes (from a to
 
 ---
 
-## ✨ Features
+##  Features
 
 - **Topic explanations** – introduction, definition, examples, applications, problems, advanced concepts and research papers, with related YouTube / Wikipedia resources
 - **Quiz generation** – from a topic or from an uploaded **PDF**, with adjustable difficulty
@@ -17,7 +17,7 @@ An AI-powered tutoring system that explains topics, generates quizzes (from a to
 - **Reasoning tools** – summarization and classification of text
 - **Dataset operations** – search / filter topics from a JSON / CSV dataset
 
-## 🧱 Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |-------|------------|
@@ -28,7 +28,7 @@ An AI-powered tutoring system that explains topics, generates quizzes (from a to
 | Validation | Pydantic |
 | Frontend | HTML, CSS, vanilla JavaScript |
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 ├── src/
@@ -53,7 +53,7 @@ An AI-powered tutoring system that explains topics, generates quizzes (from a to
 └── .env.example
 ```
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - Python 3.10+ (developed on 3.13)
@@ -62,8 +62,8 @@ An AI-powered tutoring system that explains topics, generates quizzes (from a to
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/AyeshaWaqar111/AI-Teacher-Assistant.git
+cd AI-Teacher-Assistant
 ```
 
 ### 2. Create a virtual environment and install dependencies
@@ -86,7 +86,7 @@ GEMINI_API_KEY=your_gemini_api_key_here
 HUGGINGFACE_TOKEN=your_huggingface_token_here
 ```
 
-> ⚠️ Never commit your `.env` file. It is already listed in `.gitignore`.
+>  Never commit your `.env` file. It is already listed in `.gitignore`.
 
 ### 4. Start the backend (port 5000)
 ```bash
@@ -104,7 +104,7 @@ Open <http://localhost:3000> in your browser.
 
 > The frontend calls the backend at `http://localhost:5000`, so keep both running.
 
-## 🔌 Main API Endpoints
+##  Main API Endpoints
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -123,27 +123,19 @@ Open <http://localhost:3000> in your browser.
 
 See `src/app.py` or `/docs` for the complete list.
 
-## 🎬 Demo Video
+##  Demo Video
 
-[![Watch the demo](assets/demo-thumbnail.jpg)](demo/AI-Teacher-Assistant.mp4)
+https://github.com/user-attachments/assets/c8fc8005-1c1c-4e74-9f97-734cb7de2c22
 
-▶️ Click the image to watch the project walkthrough (~4 min). A second, shorter demo is also available: [AI_Teacher_Agent_demo.mp4](demo/AI_Teacher_Agent_demo.mp4).
+Click the image to watch the project walkthrough (~4 min). 
 
-## 📄 Documentation
+##  Documentation
 
-- 📘 [Project report](reports/ProjectReport.pdf)
-- 📊 [Slides](reports/slides.pptx)
-- 🗒️ Development notes in [`notes/`](notes/)
+-  [Project report](reports/ProjectReport.pdf)
+-  [Slides](reports/slides.pptx)
+-  Development notes in [`notes/`](notes/)
 
-## 👥 Team
 
-**Group 10 – AI (Fall 2025)**
+##  License
 
-<!-- Add your names here, e.g.:
-- Name 1 – Role
-- Name 2 – Role
--->
-
-## 📜 License
-
-This project was created for educational purposes. Add a license (e.g. MIT) if you want others to reuse it.
+This project is licensed under the MIT License.
