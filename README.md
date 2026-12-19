@@ -57,8 +57,8 @@ An AI-powered tutoring system that explains topics, generates quizzes (from a to
 
 ### Prerequisites
 - Python 3.10+ (developed on 3.13)
-- A **Gemini API key** – get one free at <https://aistudio.google.com/app/apikey>
-- *(Optional)* a HuggingFace token – <https://huggingface.co/settings/tokens>
+- A **Gemini API key** 
+- *(Optional)* a HuggingFace token
 
 ### 1. Clone the repository
 ```bash
