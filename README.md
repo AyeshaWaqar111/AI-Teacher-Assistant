@@ -129,13 +129,6 @@ https://github.com/user-attachments/assets/c8fc8005-1c1c-4e74-9f97-734cb7de2c22
 
 Click the image to watch the project walkthrough (~4 min). 
 
-##  Documentation
-
--  [Project report](reports/ProjectReport.pdf)
--  [Slides](reports/slides.pptx)
--  Development notes in [`notes/`](notes/)
-
-
 ##  License
 
 This project is licensed under the MIT License.
